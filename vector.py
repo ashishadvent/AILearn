@@ -31,4 +31,4 @@ vectorstore = Chroma(
 if add_documents:
     vectorstore.add_documents(documents, ids=ids)
 
-retriever = VectorStoreRetriever(vectorstore=vectorstore, search_kwargs={"k": 5})     
+retriever = vectorstore.as_retriever(search_kwargs={"k": 5})    
